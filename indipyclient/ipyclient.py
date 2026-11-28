@@ -364,8 +364,11 @@ Setting it to None will transmit an enableBLOB for all devices set to the enable
                     await asyncio.gather(t2, t3)
                 except ConnectionRefusedError:
                     await self.warning(f"Connection refused on {self.indihost}:{self.indiport}")
-                except ConnectionError:
-                    await self.warning(f"Connection Lost on {self.indihost}:{self.indiport}")
+                except ConnectionError as e:
+                    if str(e):
+                        await self.warning(str(e))
+                    else:
+                        await self.warning(f"Connection Lost on {self.indihost}:{self.indiport}")
                 except OSError as e:
                     await self.warning(f"Connection Error on {self.indihost}:{self.indiport}")
                 except Exception:
@@ -620,8 +623,7 @@ Setting it to None will transmit an enableBLOB for all devices set to the enable
                     await asyncio.sleep(0.1)
                     continue
                 if not data:
-                    await asyncio.sleep(0.01)
-                    continue
+                    raise ConnectionError("Connection closed by server")
                 if not self.connected or self._stop:
                     return
                 self.tx_timer = None
