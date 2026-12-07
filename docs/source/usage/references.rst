@@ -18,6 +18,8 @@ Associated packages:
 indipydriver
 ^^^^^^^^^^^^
 
+Package with classes used to create INDI drivers.
+
 https://github.com/bernie-skipole/indipydriver
 
 https://pypi.org/project/indipydriver
@@ -28,6 +30,8 @@ https://indipydriver.readthedocs.io
 indipyserver
 ^^^^^^^^^^^^
 
+A Python INDI server, serves INDI drivers on a port.
+
 https://github.com/bernie-skipole/indipyserver
 
 https://pypi.org/project/indipyserver/
@@ -35,8 +39,20 @@ https://pypi.org/project/indipyserver/
 https://indipyserver.readthedocs.io
 
 
+indipygui
+^^^^^^^^^
+
+Tkinter based GUI client.
+
+https://github.com/bernie-skipole/indipygui
+
+https://pypi.org/project/indipygui
+
+
 indipyweb
 ^^^^^^^^^
+
+Web server and INDI client, connects to an INDI serving port, and serves client pages for connected browsers.
 
 https://github.com/bernie-skipole/indipyweb
 
@@ -45,6 +61,8 @@ https://pypi.org/project/indipyweb
 
 indipyterm
 ^^^^^^^^^^
+
+A terminal INDI client.
 
 https://github.com/bernie-skipole/indipyterm
 

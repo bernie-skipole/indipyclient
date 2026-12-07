@@ -38,14 +38,50 @@ The package can be installed from:
 
 https://pypi.org/project/indipyclient
 
-A terminal client 'indipyterm' is available, which itself calls on indipyclient to do the heavy lifting, and uses the textual package to present terminal characters, this is available at:
+A terminal client 'indipyterm' is available, which itself calls on indipyclient to do the heavy lifting, and uses the textual package to present terminal characters, this, and related packages by the same author are listed:
 
-https://pypi.org/project/indipyterm
+## indipyterm
+
+A terminal INDI client.
 
 https://github.com/bernie-skipole/indipyterm
 
-Similarly 'indipyweb' is available, also using indipyclient, and creates a web service which enables browsers to view and control the connected instruments. This is available at:
+https://pypi.org/project/indipyterm
+
+## indipyserver
+
+A Python INDI server, serves INDI drivers on a port.
+
+https://github.com/bernie-skipole/indipyserver
+
+https://pypi.org/project/indipyserver
+
+https://indipyserver.readthedocs.io
+
+## indipydriver
+
+Package with classes used to create INDI drivers.
+
+https://github.com/bernie-skipole/indipydriver
+
+https://pypi.org/project/indipydriver
+
+https://indipydriver.readthedocs.io
+
+## indipyweb
+
+Web server and INDI client, connects to an INDI serving port, and serves client pages for connected browsers.
+
+https://github.com/bernie-skipole/indipyweb
 
 https://pypi.org/project/indipyweb
 
-https://github.com/bernie-skipole/indipyweb
+## indipygui
+
+Tkinter based GUI client.
+
+https://github.com/bernie-skipole/indipygui
+
+https://pypi.org/project/indipygui
+
+

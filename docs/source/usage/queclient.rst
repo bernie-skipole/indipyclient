@@ -223,6 +223,16 @@ If you are using a GUI framework, you may prefer to use a framework native to yo
 
 Where 'my_env_directory' is conventionally named .venv or venv in the project directory, or under a container directory for lots of virtual environments, such as ~/.virtualenvs
 
+A full GUI client has been written using the Tkinter package and is available at:
+
+https://github.com/bernie-skipole/indipygui
+
+https://pypi.org/project/indipygui
+
+.. image:: ./indipygui.png
+
+Rather than a general purpose client, more tailored GUI clients could be written for specific instruments.
+
 An example GUI client, (ledclient1.py) created with tkinter and using QueClient, has been written at:
 
 https://github.com/bernie-skipole/inditest/tree/main/gui
