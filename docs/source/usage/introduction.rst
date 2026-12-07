@@ -88,6 +88,20 @@ This is not general purpose, but is dedicated to controlling an LED driver, also
 .. image:: ./ledclient4.png
 
 
+indipygui
+---------
+
+Similarly indipygui is a tkinter based GUI client available at
+
+https://pypi.org/project/indipygui
+
+https://github.com/bernie-skipole/indipygui
+
+and looks like:
+
+.. image:: ./indipygui.png
+
+
 indipyweb
 ---------
 
