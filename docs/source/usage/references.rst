@@ -68,6 +68,10 @@ https://github.com/bernie-skipole/indipyterm
 
 https://pypi.org/project/indipyterm
 
+So the suite of packages together look something like:
+
+.. image:: ./indisuite.png
+
 
 indipyconsole
 ^^^^^^^^^^^^^
